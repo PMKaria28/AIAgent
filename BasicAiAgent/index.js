@@ -3,7 +3,7 @@ import readlineSync from "readline-sync";
 import { GoogleGenAI } from "@google/genai";
 const History = [];
 const ai = new GoogleGenAI({
-  apiKey: "AQ.Ab8RN6LmfJmWJwsdBpuhXxwaBO7rdAN7fAEQik1nWUWJG1iNpQ",
+  apiKey: "Your_Gemini_Api_Key_Here",
 });
 function sum({ num1, num2 }) {
   return num1 + num2;
